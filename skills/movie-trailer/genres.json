@@ -1,0 +1,302 @@
+{
+  "action": {
+    "name": "Action",
+    "kind": "action",
+    "look": "high-contrast teal-and-orange color grade, anamorphic lens, 35mm film grain, dramatic backlight, sparks, smoke and dust in the air",
+    "sfx": "engines, impacts, whooshes and distant explosions",
+    "music": "an epic modern action trailer score: low pulsing synths and a ticking clock, a huge percussive hit at the turn, then driving drums, brass stabs and rising strings",
+    "vo": "a deep, gravelly movie-trailer narrator, slow and dramatic",
+    "cards": [
+      "THIS SUMMER",
+      "ONE CREW",
+      "ONE LAST JOB",
+      "NO WAY BACK"
+    ],
+    "roles": [
+      "The Leader",
+      "The Getaway Driver",
+      "The Hacker",
+      "The Muscle",
+      "The Wildcard",
+      "The Inside Man",
+      "The Rookie",
+      "The Mentor",
+      "The Double Agent",
+      "The Villain"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "impact",
+      "card": "impact",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#F0A53C",
+    "say": {
+      "voice": "Daniel",
+      "rate": 150,
+      "pitch": 0.86
+    }
+  },
+  "heist": {
+    "name": "Heist",
+    "kind": "heist",
+    "look": "sleek cool-blue and gold color grade, glossy night-time city, glass and neon reflections, smooth dolly moves, 35mm film",
+    "sfx": "ticking clocks, alarms, footsteps on marble, a vault door unlocking",
+    "music": "slick heist trailer music: a funky bass groove and snapping drums that build into a big brassy swagger, with tense string stabs",
+    "vo": "a smooth, confident narrator with a knowing smile in his voice",
+    "cards": [
+      "THE PLAN WAS PERFECT",
+      "ONE NIGHT",
+      "ONE VAULT",
+      "EVERYONE HAS A PRICE"
+    ],
+    "roles": [
+      "The Mastermind",
+      "The Safecracker",
+      "The Hacker",
+      "The Driver",
+      "The Con Artist",
+      "The Inside Man",
+      "The Lookout",
+      "The Muscle",
+      "The Detective on Their Tail"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "sans",
+      "card": "sans",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#D9B45A",
+    "say": {
+      "voice": "Daniel",
+      "rate": 160,
+      "pitch": 0.9
+    }
+  },
+  "spy": {
+    "name": "Spy thriller",
+    "kind": "spy thriller",
+    "look": "cool desaturated color grade, old European streets at dusk, long coats and sharp suits, rain on cobblestones, anamorphic lens, film grain",
+    "sfx": "rain, distant sirens, a gadget beeping, footsteps echoing",
+    "music": "a spy thriller trailer score: tense pulsing strings and a twangy guitar motif that build to a big orchestral hit",
+    "vo": "a low, quiet, serious narrator, almost a whisper",
+    "cards": [
+      "TRUST NO ONE",
+      "THEY KNOW TOO MUCH",
+      "ONE MISSION",
+      "NO NAMES"
+    ],
+    "roles": [
+      "The Agent",
+      "The Handler",
+      "The Gadget Expert",
+      "The Double Agent",
+      "The Mysterious Stranger",
+      "The Mole",
+      "The Rookie Agent",
+      "The Mastermind Villain"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "sans",
+      "card": "sans",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#BFD4E6",
+    "say": {
+      "voice": "Daniel",
+      "rate": 145,
+      "pitch": 0.88
+    }
+  },
+  "sci-fi": {
+    "name": "Sci-fi",
+    "kind": "sci-fi",
+    "look": "cold blue-and-white color grade with orange warning lights, enormous scale, haze and beams of light, spaceship interiors, anamorphic lens flares",
+    "sfx": "deep engine hum, airlock hiss, alarms, a massive low boom",
+    "music": "a sci-fi epic trailer score: deep blaring horns, shimmering synths and a slow-building pulse that erupts into huge drums and choir",
+    "vo": "a deep, calm, awed narrator",
+    "cards": [
+      "THE SIGNAL CAME",
+      "FROM BEYOND THE STARS",
+      "HUMANITY'S LAST HOPE",
+      "THE FUTURE IS NOW"
+    ],
+    "roles": [
+      "The Captain",
+      "The Pilot",
+      "The Engineer",
+      "The Scientist",
+      "The Android",
+      "The Rookie Cadet",
+      "The Alien Ambassador",
+      "The Stowaway",
+      "The Commander"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "condensed",
+      "card": "condensed",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#7FD3FF",
+    "say": {
+      "voice": "Daniel",
+      "rate": 140,
+      "pitch": 0.84
+    }
+  },
+  "horror": {
+    "name": "Horror (PG-13)",
+    "kind": "PG-13 horror",
+    "look": "dark cold green-grey color grade, desaturated, deep shadows, flickering light, fog, handheld camera, grainy film",
+    "sfx": "creaking floorboards, wind, a door slamming, a music box",
+    "music": "a PG-13 horror trailer: a music-box melody that slowly warps, low drones, creaking strings, long silences broken by sharp hits",
+    "vo": "a slow, hushed, unsettling narrator",
+    "cards": [
+      "SOMETHING IS WATCHING",
+      "DON'T LOOK BEHIND YOU",
+      "NOBODY SLEEPS TONIGHT",
+      "IT KNOWS YOUR NAME"
+    ],
+    "roles": [
+      "The Skeptic",
+      "The Believer",
+      "The One Who Hears It First",
+      "The Brave One",
+      "The Comic Relief",
+      "The Final Survivor",
+      "The Creepy Neighbor",
+      "The Ghost Expert"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "serif",
+      "card": "serif",
+      "text": "condensed"
+    },
+    "color": "#F2F2F2",
+    "accent": "#C0392B",
+    "say": {
+      "voice": "Daniel",
+      "rate": 130,
+      "pitch": 0.82
+    }
+  },
+  "comedy": {
+    "name": "Comedy",
+    "kind": "comedy",
+    "look": "bright warm sunny colors, clean even light, everyday places, wide shots that let the joke land",
+    "sfx": "everyday sounds, a crash, a cartoonish thud, people gasping",
+    "music": "upbeat feel-good comedy trailer music: handclaps, bouncy bass and horns, with sudden stops for the jokes",
+    "vo": "a warm, friendly, playful narrator",
+    "cards": [
+      "THIS SUMMER",
+      "ONE TERRIBLE IDEA",
+      "WHAT COULD GO WRONG?",
+      "EVERYTHING"
+    ],
+    "roles": [
+      "The Planner",
+      "The Chaos Agent",
+      "The One Who Overreacts",
+      "The Deadpan One",
+      "The Lovable Mess",
+      "The Know-It-All",
+      "The Accidental Hero",
+      "The Snack Guardian"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "black",
+      "card": "black",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#FFD23F",
+    "say": {
+      "voice": "Daniel",
+      "rate": 170,
+      "pitch": 0.95
+    }
+  },
+  "romcom": {
+    "name": "Romantic comedy",
+    "kind": "romantic comedy",
+    "look": "warm golden-hour light, soft focus, pastel colors, city streets and cozy cafes, gentle film grain",
+    "sfx": "city bustle, a cafe, rain on a window, laughter",
+    "music": "romantic comedy trailer music: plucky acoustic guitar, light piano and handclaps that swell into a warm, happy chorus",
+    "vo": "a warm, charming narrator with a smile in his voice",
+    "cards": [
+      "THIS VALENTINE'S DAY",
+      "TWO PEOPLE",
+      "ONE BIG MISUNDERSTANDING",
+      "LOVE IS COMPLICATED"
+    ],
+    "roles": [
+      "The Hopeless Romantic",
+      "The Love Interest",
+      "The Best Friend With Advice",
+      "The Meddling Friend",
+      "The Ex",
+      "The Rival",
+      "The Wise Bartender"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "serif",
+      "card": "serif",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#F48FB1",
+    "say": {
+      "voice": "Daniel",
+      "rate": 160,
+      "pitch": 0.93
+    }
+  },
+  "epic": {
+    "name": "Epic fantasy",
+    "kind": "epic fantasy",
+    "look": "sweeping landscapes, golden and steel-blue color grade, banners in the wind, mist over mountains, torchlight, armor and cloaks, huge wide shots",
+    "sfx": "wind, horses, swords drawn, a distant roar, a crowd cheering",
+    "music": "an epic fantasy trailer score: a lone horn over a choir, war drums, and a full orchestra rising to a heroic theme",
+    "vo": "a deep, ancient-sounding narrator, slow and grand",
+    "cards": [
+      "ONE KINGDOM",
+      "ONE PROPHECY",
+      "THE LEGEND BEGINS",
+      "RISE"
+    ],
+    "roles": [
+      "The Chosen One",
+      "The Warrior",
+      "The Wizard",
+      "The Archer",
+      "The Thief",
+      "The Wise Elder",
+      "The Dark Ruler",
+      "The Loyal Squire",
+      "The Dragon Rider"
+    ],
+    "release": "COMING SOON",
+    "fonts": {
+      "title": "serif",
+      "card": "serif",
+      "text": "condensed"
+    },
+    "color": "#FFFFFF",
+    "accent": "#E8C872",
+    "say": {
+      "voice": "Daniel",
+      "rate": 135,
+      "pitch": 0.84
+    }
+  }
+}

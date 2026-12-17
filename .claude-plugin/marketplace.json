@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "movie-studio-skill",
+  "description": "The Movie Studio skill: five free Claude skills that make you the star of your own movie trailer from one selfie",
+  "owner": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "plugins": [
+    {
+      "name": "movie-studio",
+      "description": "Five Claude skills for your own movie: the trailer written scene by scene, every scene filmed with your face, the music and the voiceover, the poster, and the casting director for your friends.",
+      "source": "./",
+      "category": "entertainment",
+      "homepage": "https://github.com/maverickmaltin/movie-studio-skill"
+    }
+  ]
+}

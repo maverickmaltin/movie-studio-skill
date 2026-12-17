@@ -1,0 +1,10 @@
+{
+  "name": "movie-studio",
+  "description": "Five free Claude skills that turn Claude into your own movie studio: it writes your movie trailer scene by scene, films every scene with your face in it, adds the music and the voiceover, makes the movie poster, and the casting director turns your friends into the cast of an action movie. No credits get spent until you say yes.",
+  "version": "1.0.0",
+  "author": { "name": "Maverick Maltin", "url": "https://mavgpt.ai" },
+  "homepage": "https://github.com/maverickmaltin/movie-studio-skill",
+  "repository": "https://github.com/maverickmaltin/movie-studio-skill",
+  "license": "MIT",
+  "keywords": ["movie trailer", "movie studio", "trailer", "movie poster", "casting", "AI video", "Seedance", "Higgsfield", "action movie", "voiceover"]
+}
