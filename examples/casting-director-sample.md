@@ -101,3 +101,18 @@ What `studio.py shots` listed: 10 stills, 10 clips (40 seconds of video at 720p)
 - `storyboard.html`, every scene with its timing, voiceover and the music brief.
 - `trailer-preview.mp4`: the whole 45-second cut with the four voiceover lines read by the Mac's
   free draft voice, at streaming loudness, and a card where each shot will go.
+
+## Filmed for real
+
+A second run, made with Higgsfield on December 18, 2026, to test every paid step: three made-up
+friends (the photos are AI-made stand-ins), cast as the Inside Man who talks her way past every
+bouncer, the Getaway Driver who fixes everyone's car but his own, and the Hacker who reads every
+message and answers none. "Left on Read": 44 seconds, 10 shots.
+
+- 10 stills (about 1 credit each), each face checked against its photo;
+- 10 Seedance 2.5 clips at 480p, 12 credits each, with Leo saying his line in his own shot;
+- 4 narrator lines, the music to the brief, and the poster art: about 10 credits together.
+
+About **140 credits** in all. `cut` made `trailer.mp4` (1920x1080, -14 LUFS) and `poster` the poster:
+
+![The poster for "Left on Read": the three friends in front of a burning city, their names across the top](filmed-sample-poster.jpg)

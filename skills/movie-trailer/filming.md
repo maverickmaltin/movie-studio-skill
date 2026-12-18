@@ -46,8 +46,10 @@ which start from the stills.
    - `estimate_audio_cost` for the voice lines and the music, if you're making them here.
 
    Add it up and ask once: **"Film all N scenes with Higgsfield? It costs about X credits."** Say what
-   a cheaper draft costs too: `"resolution": "480p"` in `trailer.json` is less than half the price,
-   then make the keepers again at 720p. Nothing is uploaded or spent until they say yes. If Higgsfield
+   a cheaper draft costs too: `"resolution": "480p"` in `trailer.json` is less than half the price.
+   Seedance 2.5 makes every 480p clip as a draft: to finish one they like at 1080p, within seven
+   days, make it again with `draft_job_id` set to the draft's job id (it's billed at the 1080p price),
+   or make the keepers again at 720p. Nothing is uploaded or spent until they say yes. If Higgsfield
    asks which balance to pay from, ask them that too.
 3. **Upload the cast photos, once.** For each file in `photos/`, run `media_upload` with the filename,
    then `curl -X PUT -T photos/maya-1.jpg "<upload_url>"` with the content type it gives, then
@@ -84,6 +86,8 @@ which start from the stills.
    voice (play the preview if there is one). Put its `voice_id` in each line's params, then
    `generate_audio` (or `generate_audio_batch`) with model `seed_audio`, and download each as its
    `save_as`: `sound/vo-02.mp3`. A line that's too fast or too slow: change `speech_rate` (-50 to 100).
+   Higgsfield's voice lines come with silence before and after the words: `check` and the cut go by
+   the words, so it starts on its cue and the silence doesn't count.
 9. **The music** (`music`). `generate_audio` with model `elevenlabs_music_v2_5`, the brief as the
    prompt, its `duration` and `force_instrumental` true. Download it as `sound/music.mp3`. The brief
    has the timestamps: where the beat drops, where it goes silent, and the big hit for the title.
