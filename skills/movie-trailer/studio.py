@@ -321,7 +321,7 @@ def speech_span(path):
     if start is not None:
         gaps.append((start, d))
     lead, last = 0.0, d
-    if gaps and gaps[0][0] <= 0.05:
+    if gaps and gaps[0][0] <= 0.1:
         lead = gaps[0][1]
     if gaps and gaps[-1][1] >= d - 0.3 and gaps[-1][0] > lead:
         last = gaps[-1][0]
